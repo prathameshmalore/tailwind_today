@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SearchEngine</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+     <link rel="shortcut icon" href="./assets/Wp_browse.jpeg" type="image/x-icon">
+
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+<body class="bg-[#f8f8fb] text-gray-800 min-h-screen flex flex-col">
+
+     <!-- Navbar -->
+  <header class="w-full px-10 py-5 flex items-center justify-between">
+    
+    <!-- Logo -->
+    <div class="flex items-center gap-3">
+      <img src="./assets/Wp_browse.jpeg" alt="" class="w-10 h-10">
+      
+      <h1 class="text-2xl font-bold text-indigo-600">
+        SearchEngine
+      </h1>
+    </div>
+
+    <!-- Nav Links -->
+    <nav class="hidden md:flex items-center gap-10 text-gray-600 font-medium">
+      <a href="#" class="hover:text-indigo-600 transition">Images</a>
+      <a href="#" class="hover:text-indigo-600 transition">Videos</a>
+      <a href="#" class="hover:text-indigo-600 transition">Shopping</a>
+      <a href="#" class="hover:text-indigo-600 transition">News</a>
+    </nav>
+
+    <!-- Profile -->
+    <div class="flex items-center gap-3">
+      <img
+        src="./assets/wp_pm.jpeg"
+        alt="profile"
+        class="w-10 h-10 rounded-full object-cover"/>
+
+      <div class="hidden sm:block">
+        <p class="text-sm font-semibold"> <h3>Prathamesh Malore</h3></p>
+      </div>
+
+      <i class="fa-solid fa-chevron-down text-sm text-gray-500"></i>
+    </div>
+  </header>
+  <hr>
+
+   <!-- Main -->
+  <main class="flex-1 flex flex-col items-center justify-start pt-16 px-4">
+
+    <!-- Search Box -->
+    <div class="w-full max-w-2xl">
+      <div
+        class="bg-white rounded-2xl shadow-sm border border-gray-100 px-6 py-4 flex items-center gap-4">
+        <i class="fa-solid fa-magnifying-glass text-gray-400"></i>
+
+        <input
+          type="text"
+          placeholder="Search everything"
+          class="flex-1 outline-none text-gray-700 placeholder-gray-400 bg-transparent"/>
+
+        <button class="text-indigo-500 hover:text-indigo-700">
+          <i class="fa-regular fa-image text-lg"></i>
+        </button>
+
+        <button class="text-indigo-500 hover:text-indigo-700">
+          <i class="fa-solid fa-microphone text-lg"></i>
+        </button>
+      </div>
+    </div>
+
+
+    <!-- Trending Section -->
+    <section class="w-full max-w-5xl mt-24 relative">
+
+      <h2 class="text-3xl font-bold text-center mb-12">
+        Today's trending searches
+      </h2>
+
+       <!-- Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- Card -->
+        <div class="bg-white rounded-2xl p-4 shadow-sm border border-gray-100 hover:shadow-md transition">
+          <div class="flex gap-4">
+            <img
+              src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=400"
+              class="w-24 h-24 rounded-xl object-cover"/>
+
+            <div class="flex flex-col justify-between">
+              <div>
+                <h4 class="font-semibold text-gray-900">
+                Major Tech Breakthrough Announced
+                </h4>
+              </div>
+
+              <div class="flex items-center gap-2 text-sm text-gray-500 mt-3">
+                <button class="border 1 rounded-full p-1">
+                  <i class="fa-solid fa-magnifying-glass"></i>
+                  <span>120K searches </span>
+               </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+          <!-- Card -->
+        <div class="bg-white rounded-2xl p-4 shadow-sm border border-gray-100 hover:shadow-md transition">
+          <div class="flex gap-4">
+            <img
+              src="./assets/download.jpg"
+              class="w-24 h-24 rounded-xl object-cover"/>
+
+            <div class="flex flex-col justify-between">
+              <div>
+                <h3 class="font-semibold text-gray-900">
+                  Environmental Progress 2025
+                </h3>
+              </div>
+
+              <div class="flex items-center gap-2 text-sm text-gray-500 mt-3">
+                <button class="border 1 rounded-full p-1">
+                  <i class="fa-solid fa-magnifying-glass"></i>
+                  <span>110K searches </span>
+               </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+          <!-- Card -->
+        <div class="bg-white rounded-2xl p-4 shadow-sm border border-gray-100 hover:shadow-md transition">
+          <div class="flex gap-4">
+            <img
+              src="./assets/download (1).jpg"
+              class="w-24 h-24 rounded-xl object-cover"/>
+
+            <div class="flex flex-col justify-between">
+              <div>
+                <h3 class="font-semibold text-gray-900">
+                  Morning Affirmations Mental Health
+                </h3>
+              </div>
+
+              <div class="flex items-center gap-2 text-sm text-gray-500 mt-3">
+                <button class="border 1 rounded-full p-1">
+                  <i class="fa-solid fa-magnifying-glass"></i>
+                  <span>110K searches </span>
+               </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+           <!-- Card -->
+        <div class="bg-white rounded-2xl p-4 shadow-sm border border-gray-100 hover:shadow-md transition">
+          <div class="flex gap-4">
+            
+            <div class="flex flex-col justify-between">
+              <div>
+                <h3 class="font-semibold text-gray-900">
+                  Best Spring Travel Destinations 2025
+                </h3>
+                   For a spring 2025 trip, consider....
+              </div>
+
+              <div class="flex items-center gap-2 text-sm text-gray-500 mt-3">
+                  <button class="border 1 rounded-full p-1">
+                  <i class="fa-solid fa-magnifying-glass"></i>
+               <span>100K searches </span>
+               </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+        <!-- Card -->
+        <div class="bg-white rounded-2xl p-4 shadow-sm border border-gray-100 hover:shadow-md transition">
+          <div class="flex gap-4">
+            <img
+              src="./assets/download (2).jpg"
+              class="w-24 h-24 rounded-xl object-cover"/>
+
+            <div class="flex flex-col justify-between">
+              <div>
+                <h3 class="font-semibold text-gray-900">
+                  Easy Home Workouts for Beginners
+                </h3>
+              </div>
+
+              <div class="flex items-center gap-2 text-sm text-gray-500 mt-3">
+                <button class="border 1 rounded-full p-1">
+                  <i class="fa-solid fa-magnifying-glass"></i>
+                  <span>90K searches </span>
+               </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+         <!-- Card -->
+        <div class="bg-white rounded-2xl p-4 shadow-sm border border-gray-100 hover:shadow-md transition">
+          <div class="flex gap-4">
+            <img
+              src="./assets/download (3).jpg"
+              class="w-24 h-24 rounded-xl object-cover"/>
+
+            <div class="flex flex-col justify-between">
+              <div>
+                <h3 class="font-semibold text-gray-900">
+                  Top Trending Fashion Styles This Season
+                </h3>
+              </div>
+
+              <div class="flex items-center gap-2 text-sm text-gray-500 mt-3">
+                <button class="border 1 rounded-full p-1">
+                  <i class="fa-solid fa-magnifying-glass"></i>
+                  <span>80K searches </span>
+               </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+
+       <!-- Show More -->
+      <div class="flex justify-center mt-14">
+        <button class="bg-indigo-600 hover:bg-indigo-700 text-white px-8 py-3 rounded-xl font-medium shadow-lg transition">
+          Show More
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="w-full border-t border-gray-200 mt-20">
+    <div
+      class="max-w-5xl mx-auto px-6 py-6 flex flex-wrap items-center justify-center gap-8 text-sm text-gray-500">
+      <a href="#" class="hover:text-indigo-600">Manage Cookies</a>
+      <a href="#" class="hover:text-indigo-600">Privacy</a>
+      <a href="#" class="hover:text-indigo-600">Legal</a>
+      <a href="#" class="hover:text-indigo-600">About us</a>
+      <a href="#" class="hover:text-indigo-600">Help</a>
+      <a href="#" class="hover:text-indigo-600">Feedback</a>
+    </div>
+  </footer>
+    
+</body>
+</html>
